@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Studio Gates
+Comment=Selectively blur or cover specific faces in videos offline
+Exec=faceblur-desktop %f
+Icon=com.studiogates.FaceBlur
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+MimeType=video/mp4;video/x-matroska;video/quicktime;video/x-msvideo;
+Keywords=video;blur;privacy;face;censor;emoticon;

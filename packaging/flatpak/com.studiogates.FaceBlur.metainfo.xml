@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.studiogates.FaceBlur</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Studio Gates</name>
+  <summary>Offline AI selective video face blurring &amp; sticker studio</summary>
+  <description>
+    <p>
+      Studio Gates lets you scan videos locally to detect unique faces, select
+      specific people to blur or keep clear, and apply Gaussian blur, Pixelate,
+      Emoticons, or custom image stickers — all 100% offline on your device.
+    </p>
+    <ul>
+      <li>Automatic face scanning and smart merge suggestions</li>
+      <li>Per-person style and target region (Full Face, Mouth Only, Eyes Only)</li>
+      <li>Live video preview with velocity-predicted motion tracking</li>
+      <li>Save and reopen projects (.faceblur)</li>
+      <li>No cloud uploads — complete privacy</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">com.studiogates.FaceBlur.desktop</launchable>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.1.0" date="2026-12-08" />
+  </releases>
+</component>

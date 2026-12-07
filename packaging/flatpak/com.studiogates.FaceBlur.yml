@@ -1,0 +1,44 @@
+app-id: com.studiogates.FaceBlur
+runtime: org.freedesktop.Platform
+runtime-version: '24.08'
+sdk: org.freedesktop.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: faceblur-desktop
+
+finish-args:
+  - --share=ipc
+  - --share=network
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --filesystem=home
+
+modules:
+  - name: ffmpeg
+    config-opts:
+      - --enable-shared
+      - --disable-static
+      - --disable-doc
+      - --enable-libopenh264
+    sources:
+      - type: archive
+        url: https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz
+        sha256: REPLACE_WITH_ACTUAL_SHA256
+
+  - name: studio-gates
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/rust-stable/bin
+      env:
+        CARGO_HOME: /run/build/studio-gates/cargo
+    build-commands:
+      - cargo build --release -p faceblur-desktop --offline
+      - install -Dm755 target/release/faceblur-desktop /app/bin/faceblur-desktop
+      - install -Dm644 packaging/flatpak/com.studiogates.FaceBlur.desktop /app/share/applications/com.studiogates.FaceBlur.desktop
+      - install -Dm644 packaging/flatpak/com.studiogates.FaceBlur.metainfo.xml /app/share/metainfo/com.studiogates.FaceBlur.metainfo.xml
+      - install -Dm644 packaging/icons/icon-256.png /app/share/icons/hicolor/256x256/apps/com.studiogates.FaceBlur.png
+      - install -Dm644 packaging/icons/icon-128.png /app/share/icons/hicolor/128x128/apps/com.studiogates.FaceBlur.png
+    sources:
+      - type: dir
+        path: ../..

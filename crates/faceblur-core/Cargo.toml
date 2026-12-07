@@ -1,0 +1,13 @@
+[package]
+name = "faceblur-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Cross-platform InsightFace face detection, recognition, clustering, and blurring engine"
+
+[dependencies]
+anyhow = "1.0"
+image = "0.25"
+ort = "2.0.0-rc.15"
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2.0"

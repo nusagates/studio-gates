@@ -1,0 +1,314 @@
+# English (en) translation catalog for FaceBlur Studio
+msgid ""
+msgstr ""
+"Project-Id-Version: FaceBlur Studio 0.1.0\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "app.title"
+msgstr "Studio Gates"
+
+msgid "model.pack.buffalo_l"
+msgstr "Model: High Accuracy"
+
+msgid "model.pack.buffalo_sc"
+msgstr "Model: Fast & Light"
+
+msgid "model.ready"
+msgstr "Model Ready"
+
+msgid "model.download"
+msgstr "Download Model"
+
+msgid "model.downloading"
+msgstr "Downloading {pack}..."
+
+msgid "model.missing"
+msgstr "InsightFace model is not available. Click 'Download Model' above."
+
+msgid "model.missing_error"
+msgstr "InsightFace model is not available."
+
+msgid "ffmpeg.ok"
+msgstr "FFmpeg OK"
+
+msgid "ffmpeg.missing"
+msgstr "FFmpeg Not Found"
+
+msgid "ffmpeg.missing_status"
+msgstr "FFmpeg was not found. Click 'Download FFmpeg' above to install it automatically."
+
+msgid "ffmpeg.download"
+msgstr "Download FFmpeg"
+
+msgid "ffmpeg.downloading"
+msgstr "Downloading FFmpeg (LGPL)..."
+
+msgid "ffmpeg.ready_status"
+msgstr "FFmpeg downloaded and ready!"
+
+msgid "status.ready"
+msgstr "Ready. Choose a video file to get started."
+
+msgid "status.video_loaded"
+msgstr "Video loaded. Click 'Scan Faces Now' to detect people."
+
+msgid "status.loading_model"
+msgstr "Loading InsightFace model..."
+
+msgid "status.scanning"
+msgstr "Scanning sample frame {done}/{total} ({faces} face detections)..."
+
+msgid "status.clustering"
+msgstr "Clustering unique face identities..."
+
+msgid "status.scan_complete"
+msgstr "Scan complete! Found {count} unique faces."
+
+msgid "status.export_starting"
+msgstr "Starting video render & blur..."
+
+msgid "status.export_progress"
+msgstr "Rendering frame {done}/{total}..."
+
+msgid "status.export_finishing"
+msgstr "Finishing encoding & audio muxing..."
+
+msgid "status.export_complete"
+msgstr "Export complete: {path}"
+
+msgid "error.open_video"
+msgstr "Failed to open video: {err}"
+
+msgid "error.no_target"
+msgstr "Please select at least 1 face to blur first."
+
+msgid "btn.cancel"
+msgstr "Cancel"
+
+msgid "step1.title"
+msgstr "1. Choose Video"
+
+msgid "step1.open_video"
+msgstr "Open Video File..."
+
+msgid "step2.title"
+msgstr "2. Scan Faces in Video"
+
+msgid "step2.sampling"
+msgstr "Sampling:"
+
+msgid "step2.scan_now"
+msgstr "Scan Faces Now"
+
+msgid "step3.title"
+msgstr "3. Select Faces ({count} people)"
+
+msgid "step3.select_all"
+msgstr "Select All"
+
+msgid "step3.clear_all"
+msgstr "Clear All"
+
+msgid "step3.empty"
+msgstr "No faces detected yet.\nOpen a video and click Scan Faces Now."
+
+msgid "step3.person_stats"
+msgstr "Seen {count}x  •  Score {score}"
+
+msgid "step3.blur_this"
+msgstr "Blur this face"
+
+msgid "step3.view"
+msgstr "View"
+
+msgid "blur.style_label"
+msgstr "Blur Style:"
+
+msgid "blur.style.gaussian"
+msgstr "Gaussian"
+
+msgid "blur.style.pixelate"
+msgstr "Pixelate"
+
+msgid "blur.style.emoticon"
+msgstr "Emoticon"
+
+msgid "blur.shape_label"
+msgstr "Shape:"
+
+msgid "blur.shape.oval"
+msgstr "Soft Oval"
+
+msgid "blur.shape.box"
+msgstr "Box"
+
+msgid "blur.show_others"
+msgstr "Mark other faces"
+
+msgid "btn.export_video"
+msgstr "Export Video..."
+
+msgid "emoticon.choose"
+msgstr "Choose Emoticon:"
+
+msgid "emoticon.custom_btn"
+msgstr "Choose Image..."
+
+msgid "emoticon.custom_loaded"
+msgstr "Custom: {name}"
+
+msgid "emoticon.smile"
+msgstr "😊 Smile"
+
+msgid "emoticon.cool"
+msgstr "😎 Cool"
+
+msgid "emoticon.laugh"
+msgstr "😂 Laugh"
+
+msgid "emoticon.love"
+msgstr "😍 Love"
+
+msgid "emoticon.heart"
+msgstr "❤️ Heart"
+
+msgid "emoticon.cat"
+msgstr "🐱 Cat"
+
+msgid "emoticon.star"
+msgstr "⭐ Star"
+
+msgid "slider.strength"
+msgstr "Strength:"
+
+msgid "slider.padding"
+msgstr "Padding:"
+
+msgid "slider.threshold"
+msgstr "Match Threshold:"
+
+msgid "preview.play"
+msgstr "▶ Play Preview"
+
+msgid "preview.pause"
+msgstr "⏸ Pause"
+
+msgid "preview.placeholder"
+msgstr "Video preview will appear here"
+
+msgid "blur.region_label"
+msgstr "Target:"
+
+msgid "blur.region.full_face"
+msgstr "Full Face"
+
+msgid "blur.region.mouth_only"
+msgstr "Mouth Only"
+
+msgid "blur.region.eyes_only"
+msgstr "Eyes Only"
+
+msgid "project.open"
+msgstr "Open Project..."
+
+msgid "project.save"
+msgstr "Save Project"
+
+msgid "project.save_as"
+msgstr "Save As..."
+
+msgid "status.project_saved"
+msgstr "Project saved: {path}"
+
+msgid "status.project_loaded"
+msgstr "Project loaded: {count} faces restored."
+
+msgid "error.project_save"
+msgstr "Failed to save project: {err}"
+
+msgid "error.project_load"
+msgstr "Failed to load project: {err}"
+
+msgid "person.style_label"
+msgstr "Style:"
+
+msgid "person.style_global"
+msgstr "Global (Default)"
+
+msgid "person.style_custom_img"
+msgstr "Custom Image"
+
+msgid "person.region_label"
+msgstr "Target:"
+
+msgid "person.region_global"
+msgstr "Global (Default)"
+
+msgid "suggest.title"
+msgstr "Merge Suggestions ({count})"
+
+msgid "suggest.merge_all"
+msgstr "Merge All"
+
+msgid "suggest.merge_one"
+msgstr "Merge"
+
+msgid "suggest.dismiss"
+msgstr "Ignore"
+
+msgid "suggest.similarity"
+msgstr "{pct}% match"
+
+msgid "menu.file"
+msgstr "File"
+
+msgid "menu.tools"
+msgstr "Tools"
+
+msgid "menu.language"
+msgstr "Language"
+
+msgid "menu.exit"
+msgstr "Exit"
+
+msgid "step3.merge"
+msgstr "Merge ({count})"
+
+msgid "step3.merge_check"
+msgstr "Merge"
+
+msgid "step3.keep_clear_this"
+msgstr "Keep clear"
+
+msgid "blur.invert_mode"
+msgstr "Invert (Blur others)"
+
+msgid "export.quality_label"
+msgstr "Quality:"
+
+msgid "export.quality.fast"
+msgstr "Fast"
+
+msgid "export.quality.balanced"
+msgstr "Balanced"
+
+msgid "export.quality.high"
+msgstr "High"
+
+msgid "export.res_label"
+msgstr "Res:"
+
+msgid "export.res.original"
+msgstr "Original"
+
+msgid "export.mute_audio"
+msgstr "Mute Audio"
+
+msgid "lang.label"
+msgstr "Lang:"
+
+msgid "preview.drop_hint"
+msgstr "Drop a video or .faceblur project file here, or click Open Video File"

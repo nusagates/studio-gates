@@ -1,0 +1,26 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Runtime downloaded models, FFmpeg binaries, and packaging output
+/models/
+/bin/
+/dist/
+
+# User media & test project files
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.m4v
+*.faceblur
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/

@@ -1,0 +1,30 @@
+name: studio-gates
+base: core24
+version: '0.1.0'
+summary: Offline AI selective video face blurring studio
+description: |
+  Studio Gates detects unique faces in your videos locally and lets you
+  selectively blur or cover specific people (Full Face, Mouth Only, or Eyes Only)
+  using Gaussian blur, Pixelate, Emoticons, or custom image stickers.
+
+grade: stable
+confinement: strict
+
+apps:
+  studio-gates:
+    command: bin/faceblur-desktop
+    extensions: [gnome]
+    plugs:
+      - home
+      - network
+      - opengl
+      - wayland
+      - x11
+
+parts:
+  studio-gates:
+    plugin: rust
+    source: .
+    rust-features: []
+    stage-packages:
+      - ffmpeg
